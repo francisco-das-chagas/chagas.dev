@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 
-[🔗 Ver ao vivo](https://chagas-dev-nine.vercel.app) • [📁 Código fonte](https://github.com/francisco-das-chagas/chagas.dev)
+[🔗 Ver ao vivo](https://chagas-dev2026.vercel.app/) • [📁 Código fonte](https://github.com/francisco-das-chagas/chagas.dev)
 
 </div>
 
